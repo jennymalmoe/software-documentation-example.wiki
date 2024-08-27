@@ -6,6 +6,8 @@ BOHO Living - Good vibes only!
 
 *Home decor - Fashion - Free Spirit*
 
+![Placeholder image](https://images.unsplash.com/photo-1644310972589-643a2099d946?q=80&w=3000&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+
 BOHO Living (referred to "B.L" in readme) is an online home decor shop that offers a selection of trendy home decor and fashion items inspired by the modern bohemian style.
 
 This is an e-commerce web application for a fictional company, created for the purposes of satisfying the requirements for the Code Institute Full Stack Development Course Milestone Project 4. The application features e-commerce functionality, payments using stripe, a blog section for admin as well as users to add blog posts, confirmation emails, CRUD functionality for admin to add stock items, and an admin section, for the admin user to access database records.
@@ -216,8 +218,7 @@ Shop now button at landing page has a subtly animated shadow effect. Well-design
 The CTA button is used to help user navigate the site and to get visitors to do what I want them to do (look at the products and make a purchase). The CTA text used is "Shop now", ans is direct and clear. It engages the visitor and makes it crystal clear which action the visitor is expected to take (click and shop). The CTA copy simply states the website’s conversion goal. By adding the word "now", I'm creating a sense of urgency that is a necessary condition for successful CTA copy. 
 
 All buttons are either black, white or orange. 
-  
-![Color scheme](media/color_scheme.png)
+ 
 
 ### Typography
 
@@ -226,8 +227,6 @@ This project contains two different fonts, one type for headings and CTAs (butto
 Lato is an open source, sans-serif font. Lato font is the main font used throughout the site with Architects Daughter font used to headers and logo. The font is created to give the letterforms familiar harmony and elegance. The semi-rounded details of the letters give Lato a feeling of warmth, while the strong structure provides stability and seriousness. Lato is used in the body content for the site to appear to be approachable which is the main goal for this website. 
     
 Architects Daughter font incorporates the graphic, squared look of architectural writing, combined with the natural feel of daily handwriting. It is clean but unconventional and gives the site a relaxed vibe. The combination of these two fonts represents both the webshop/business side aswell as the relaxed boho approach. 
-
-![Fonts](media/fonts.png)
 
 ### Imagery
 
@@ -260,11 +259,7 @@ These feautures also proves that it meets the requirement of each user story.
 * An account with Super User privileges has been created for testing purposes.
 * Responsive site on all devices.
 
-![Navbar](media/navbar.png)
 
-![Collapsed navbar](media/collapsed_navbar.png)
-
-![Footer](media/footer.png)
 
 **Home**
 
