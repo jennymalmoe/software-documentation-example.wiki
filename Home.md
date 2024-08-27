@@ -6,10 +6,6 @@ BOHO Living - Good vibes only!
 
 *Home decor - Fashion - Free Spirit*
 
-[View GitHub repository here!](https://github.com/jennymalmoe/MSP4)
-
-[View GitHub repository here!](https://github.com/jennymalmoe/software-documentation-example/screen_all_devices.png)
-
 <br>
 
 ![site on different devices](media/screen_all_devices.png) 
